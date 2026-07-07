@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+
+# secrets / local runtime state
+.env
+.claude/settings.local.json
+run_state.json
+bot.log
+live_trades.csv
+HALT
+
+# downloaded market data (large, regenerate via download_kite_data.py)
+data/
+
+.DS_Store

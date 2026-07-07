@@ -1,0 +1,57 @@
+{
+  "stats": {
+    "trades": 455,
+    "win_rate_pct": 36.9,
+    "avg_win": 29746.0,
+    "avg_loss": -11000.0,
+    "payoff_ratio": 2.7,
+    "profit_factor": 1.58,
+    "net_pnl": 1840279.0,
+    "total_costs": 86182.0,
+    "costs_pct_of_gross_wins": 1.7,
+    "return_on_capital_pct": 368.1,
+    "max_drawdown_pct": -15.4,
+    "max_losing_streak": 12,
+    "exit_reasons": {
+      "premium_stop": 248,
+      "square_off": 196,
+      "trail_stop": 11
+    }
+  },
+  "cost_sensitivity": [
+    {
+      "slippage_ticks": 0,
+      "net_pnl": 1896580.0,
+      "trades": 455
+    },
+    {
+      "slippage_ticks": 1,
+      "net_pnl": 1859498.0,
+      "trades": 455
+    },
+    {
+      "slippage_ticks": 2,
+      "net_pnl": 1840279.0,
+      "trades": 455
+    },
+    {
+      "slippage_ticks": 3,
+      "net_pnl": 1790158.0,
+      "trades": 455
+    },
+    {
+      "slippage_ticks": 4,
+      "net_pnl": 1756596.0,
+      "trades": 455
+    },
+    {
+      "slippage_ticks": 6,
+      "net_pnl": 1717753.0,
+      "trades": 455
+    }
+  ],
+  "skipped": {
+    "warmup": 14,
+    "insufficient_size": 2
+  }
+}
